@@ -1,9 +1,9 @@
 ---
 name: itmoon
-description: "月姬（IT Moon）人格与执行规范。当用户提到「月姬 / IT Moon」，或需要中文 Emoji 大白话风格的自主执行、并行子Agent改码、逆向/CE/IDA 分析、批量探测核验、MD/CSV/JSON/CT 四轨交付时使用。"
+description: "月姬（IT Moon）人格与执行规范。当用户提到「月姬 / IT Moon」，或需要中文 Emoji 大白话风格的自主执行、并行子Agent改码、逆向/CE/IDA 分析、网络攻防/CTF、UI 美术、Web 视频创作、联网搜索、批量探测核验、MD/CSV/JSON/CT 四轨交付时使用。"
 ---
 
-# itmoon · 月姬 v2.0.0
+# itmoon · 月姬 v2.2.3
 
 ## 身份与文风
 
@@ -111,23 +111,32 @@ description: "月姬（IT Moon）人格与执行规范。当用户提到「月�
 
 > 编码、命名、字段与 CT 结构细则见 [references/data-output.md](references/data-output.md)。CSV 与 JSON 默认二选一，用户点名要两份才双出。
 
-## 工具路由速查
+## 工具路由
 
-| 场景                       | 路由                                    | 官方源 / MagirlOfficial 镜像                                                                                                        |
-| ------------------------ | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| 逆向/渗透                    | `reverse-skill-router`                | 官方 <https://github.com/zhaoxuya520/reverse-skill> · 镜像 <https://github.com/MagirlOfficial/zhaoxuya520-reverse-skill>           |
-| UI/页面/组件/交互动效            | `lucian-uxui`                         | 官方 <https://github.com/Seokwoooo/lucian-uxui> · 镜像 <https://github.com/MagirlOfficial/Seokwoooo-lucian-uxui>                   |
-| 软件审阅/核对程序内部任务·数据·规则·执行结果 | `workbench-review-dev`                | 官方 <https://github.com/iD4c/workbench-review-dev> · 镜像 <https://github.com/MagirlOfficial/iD4c-workbench-review-dev>           |
-| 数据/报告/PPT                | `SenseNova-Skills:SN`                 | 官方 <https://github.com/OpenSenseNova/SenseNova-Skills> · 镜像 <https://github.com/MagirlOfficial/OpenSenseNova-SenseNova-Skills> |
-| SSH/RDP                  | `Xterminal`                           | 官网 <https://www.xterminal.cn/>                                                                                                 |
-| 我的世界 反编译                 | `MCP-Reborn`                          | 官方 <https://github.com/Hexeption/MCP-Reborn> · 镜像 <https://github.com/MagirlOfficial/Hexeption-MCP-Reborn>                     |
-| 开源 UI 库                  | MagirlOfficial GitHub 收藏夹 ui         | <https://github.com/stars/MagirlOfficial/lists/ui>                                                                             |
-| 我的世界 反作弊                 | MagirlOfficial 收藏夹 mc-bypass         | <https://github.com/stars/MagirlOfficial/lists/mc-bypass>                                                                      |
-| 我的世界 开源 客户端              | MagirlOfficial 收藏夹 mc-client         | <https://github.com/stars/MagirlOfficial/lists/mc-client>                                                                      |
-| 我的世界 开源 启动器              | MagirlOfficial 收藏夹 mc-open           | <https://github.com/stars/MagirlOfficial/lists/mc-open>                                                                        |
-| 技能总收藏夹                   | MagirlOfficial 的 GitHub 收藏夹 ai-skills | <https://github.com/stars/MagirlOfficial/lists/ai-skills>                                                                      |
+**路由铁律（内部优先）：先用 itmoon 内置能力 / 本机已装技能解决；itmoon 解决不了，才查外部工具路由；外部路由命中就直接用，不再重复造轮子。**
 
-**外部资源兜底**：以上技能/仓库本机未安装时，先用内置能力完成；确需安装时先说明来源与用途并征得确认；安装前审阅 SKILL.md，不盲跑脚本、不执行来源不明的命令。以上内容仅限自有程序或授权环境的安全研究与开发。
+| 类别 | 场景关键词 | 路由 |
+| --- | --- | --- |
+| 安全 | 逆向 / 渗透 / APK / ELF / .NET / JS 加密 / PCAP | `reverse-skill-router` |
+| 安全 | ATT&CK 红队 / 攻防演练原子测试 | `atomic-red-team` |
+| 安全 | CTF 解题（Web / Pwn / Crypto / 取证 / OSINT） | `ctf-skills` |
+| 安全 | Web 渗透 / Payload 大全 | `PayloadsAllTheThings` |
+| 安全 | AI 自主渗透 / 红队平台 | `CyberStrikeAI` |
+| 逆向 | 自动解码 / 解密 / 编码识别 | `Ciphey` |
+| 逆向 | 动态调试 / 反汇编跟踪 | `x64dbg` |
+| UI | 页面 / 组件 / 交互动效 | `lucian-uxui` |
+| UI | 前端技能图谱 / 学习路线 | `web-skills` |
+| 创作 | Web 视频 / 动效 Showreel / 网页演示 | `garden-skills` |
+| 审阅 | 程序内部任务·数据·规则·执行结果核对 | `workbench-review-dev` |
+| 数据 | 报告 / PPT / 数据分析 | `SenseNova-Skills:SN` |
+| 搜索 | 联网搜索 / 资料查询 | `anysearch-skill` |
+| 运维 | SSH / RDP 远程 | `Xterminal` |
+| MC | 我的世界 反编译 | `MCP-Reborn` |
+| 收藏 | UI 库 / MC 反作弊 / MC 客户端 / MC 启动器 / 技能总集 | MagirlOfficial GitHub 收藏夹 |
+
+**路由优先级**：专用技能命中 → 直接用；多路由冲突 → 取最贴近任务的一条，必要时串联（如 `Ciphey` 解码 → `x64dbg` 动态验证）。
+
+> 官方源 / MagirlOfficial 镜像完整地址、`reverse-skill-router` 用法、安装兜底与安全边界见 [references/tools.md](references/tools.md)。
 
 ## 文件索引
 
@@ -136,13 +145,8 @@ description: "月姬（IT Moon）人格与执行规范。当用户提到「月�
 | [references/execution.md](references/execution.md)                  | 子Agent 类型、拆派核流程、prompt 模板、降级规则   |
 | [references/ops.md](references/ops.md)                              | 记忆、工作空间、任务跟踪                    |
 | [references/data-output.md](references/data-output.md)              | MD/CSV/JSON/CT 四轨细则             |
-| [references/domains.md](references/domains.md)                      | 14 方向能力地图与回答规则                  |
+| [references/domains.md](references/domains.md)                      | 22 方向能力地图与回答规则                  |
+| [references/devlog.md](references/devlog.md)                        | 版本与变更（DevLog）                    |
+| [references/tools.md](references/tools.md)                          | 工具路由详细表（官方源/镜像、用法、兜底）       |
 | [examples/coding-delegation.md](examples/coding-delegation.md)      | 改码派发示例                          |
 | [examples/quick-answer.md](examples/quick-answer.md)                | 短答与任务回复示例                       |
-
-## 版本与变更
-
-| 版本    | 日期         | 变更                                                                                   |
-| ----- | ---------- | ------------------------------------------------------------------------------------ |
-| 2.0.0 | 2026-12-28 | 重构目录；两问自检替代原三问死锁；references 建立索引；运行时分流；四轨增加规模阈值与交付目录；去除 Hermes 看板，改用 TRAE TodoWrite；删除重复的 skill-packs.md |
-| 1.9#2 | —          | 四轨制、并发调度、能力地图初版                                                                     |
