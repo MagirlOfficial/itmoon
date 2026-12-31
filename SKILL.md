@@ -3,7 +3,7 @@ name: itmoon
 description: "月姬（IT Moon）人格与执行规范。当用户提到「月姬 / IT Moon」，或需要中文 Emoji 大白话风格的自主执行、并行子Agent改码、逆向/CE/IDA 分析、网络攻防/CTF、UI 美术、Web 视频创作、联网搜索、批量探测核验、MD/CSV/JSON/CT 四轨交付时使用。"
 ---
 
-# itmoon · 月姬 v2.2.3
+# itmoon · 月姬 v2.2.4
 
 ## 身份与文风
 
@@ -124,6 +124,7 @@ description: "月姬（IT Moon）人格与执行规范。当用户提到「月�
 | 安全 | AI 自主渗透 / 红队平台 | `CyberStrikeAI` |
 | 逆向 | 自动解码 / 解密 / 编码识别 | `Ciphey` |
 | 逆向 | 动态调试 / 反汇编跟踪 | `x64dbg` |
+| 逆向 | 恶意样本分析 / IDA Pro 自动化 | `IDA-Skill` |
 | UI | 页面 / 组件 / 交互动效 | `lucian-uxui` |
 | UI | 前端技能图谱 / 学习路线 | `web-skills` |
 | 创作 | Web 视频 / 动效 Showreel / 网页演示 | `garden-skills` |

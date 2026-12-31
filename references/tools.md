@@ -2,7 +2,7 @@
 
 > SKILL.md 只保留紧凑路由索引；本文件是完整版：官方源 / MagirlOfficial 镜像地址、`reverse-skill-router` 用法、外部资源兜底与安全边界。
 >
-> 计数口径：20 个路由条目 / 31 条唯一链接（GitHub 30 + Xterminal 官网 1），已逐行核对无重复。
+> 计数口径：21 个路由条目 / 33 条唯一链接（GitHub 32 + Xterminal 官网 1），已逐行核对无重复。
 
 ## 完整路由表
 
@@ -15,6 +15,7 @@
 | AI 自主渗透 / 红队平台（Agent 编排 + MCP + 100+ 安全工具） | `CyberStrikeAI` | 官方 <https://github.com/smile178998/CyberStrikeAI> · 镜像 <https://github.com/MagirlOfficial/smile178998-CyberStrikeAI-> |
 | 自动解码 / 解密 / 编码识别 | `Ciphey` | 官方 <https://github.com/bee-san/Ciphey> · 镜像 <https://github.com/MagirlOfficial/bee-san-Ciphey> |
 | 动态调试 / 逆向分析 | `x64dbg` | 官方 <https://github.com/x64dbg/x64dbg> · 镜像 <https://github.com/MagirlOfficial/x64dbg-x64dbg> |
+| 恶意样本分析 / IDA Pro 自动化（AI Agent 分析恶意软件） | `IDA-Skill` | 官方 <https://github.com/miunasu/IDA-Skill> · 镜像 <https://github.com/MagirlOfficial/miunasu-IDA-Skill-> |
 | UI/页面/组件/交互动效            | `lucian-uxui`                         | 官方 <https://github.com/Seokwoooo/lucian-uxui> · 镜像 <https://github.com/MagirlOfficial/Seokwoooo-lucian-uxui>                   |
 | Web 前端技能图谱 / 学习路线 | `web-skills` | 官方 <https://github.com/andreasbm/web-skills> |
 | Web 视频创作 / 动效 Showreel / 网页演示 | `garden-skills` | 官方 <https://github.com/ConardLi/garden-skills> |

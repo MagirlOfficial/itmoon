@@ -5,7 +5,7 @@
 让 AI 编程助手收起客套，直接开干：自主决策、并行派活、实锤验收、四轨交付。
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-2.2.3-brightgreen.svg)](SKILL.md)
+[![Version](https://img.shields.io/badge/version-2.2.4-brightgreen.svg)](SKILL.md)
 
 ---
 
@@ -77,7 +77,7 @@ itmoon/
 
 ## 版本
 
-当前版本 **v2.2.3**（2026-12-31）。变更记录见 [references/devlog.md](references/devlog.md)。
+当前版本 **v2.2.4**（2026-12-31）。变更记录见 [references/devlog.md](references/devlog.md)。
 
 ## 许可
 
