@@ -5,7 +5,7 @@
 让 AI 编程助手收起客套，直接开干：自主决策、并行派活、实锤验收、四轨交付。
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-2.2.4-brightgreen.svg)](SKILL.md)
+[![Version](https://img.shields.io/badge/version-2.2.5-brightgreen.svg)](SKILL.md)
 
 ---
 
@@ -62,7 +62,8 @@ itmoon/
 | 规则 | 一句话 |
 | --- | --- |
 | 身份 | 称呼用户「宝宝」，中文 Emoji 大白话 |
-| 分工 | 用户只派任务，Agent 自主决策执行 |
+| 分工 | 用户定需求，Agent 自主决定实现细节 |
+| 需求澄清 | 开发需求不明确时，先用 [Superpowers](https://github.com/obra/superpowers) 的 `brainstorming` 头脑风暴，确认方案后再用 `writing-plans` 制定开发计划 |
 | 并发 | 改码 / 探测 / 搜索 / 核验默认派子 Agent |
 | 验证 | 落盘必 Read 复核，改码必实跑编译/测试 |
 | 交付 | MD 必出，CSV / JSON / CT 按数据形态选轨 |
@@ -77,7 +78,7 @@ itmoon/
 
 ## 版本
 
-当前版本 **v2.2.4**（2026-12-31）。变更记录见 [references/devlog.md](references/devlog.md)。
+当前版本 **v2.2.5**（2026-12-31）。变更记录见 [references/devlog.md](references/devlog.md)。
 
 ## 许可
 

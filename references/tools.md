@@ -2,12 +2,13 @@
 
 > SKILL.md 只保留紧凑路由索引；本文件是完整版：官方源 / MagirlOfficial 镜像地址、`reverse-skill-router` 用法、外部资源兜底与安全边界。
 >
-> 计数口径：21 个路由条目 / 33 条唯一链接（GitHub 32 + Xterminal 官网 1），已逐行核对无重复。
+> 计数口径：22 个路由条目 / 35 条唯一链接（GitHub 34 + Xterminal 官网 1），已逐行核对无重复。
 
 ## 完整路由表
 
 | 场景                       | 路由                                    | 官方源 / MagirlOfficial 镜像                                                                                                        |
 | ------------------------ | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| 开发需求描述不详细 | Superpowers：`brainstorming` → 确认方案 → `writing-plans` | 官方 <https://github.com/obra/superpowers> · 镜像 <https://github.com/MagirlOfficial/-obra-superpowers-> |
 | 逆向/渗透（APK / ELF / .NET / JS 加密 / PCAP / CTF） | `reverse-skill-router` v1.0.1 | 官方 <https://github.com/zhaoxuya520/reverse-skill> · 镜像 <https://github.com/MagirlOfficial/zhaoxuya520-reverse-skill> |
 | 红队 / 攻防演练（ATT&CK 原子测试） | `atomic-red-team` | 官方 <https://github.com/redcanaryco/atomic-red-team> · 镜像 <https://github.com/MagirlOfficial/redcanaryco-atomic-red-team> |
 | CTF 解题（Web / Pwn / Crypto / 逆向 / 取证 / OSINT） | `ctf-skills` | 官方 <https://github.com/ljagiello/ctf-skills> · 镜像 <https://github.com/MagirlOfficial/ljagiello-ctf-skills> |
